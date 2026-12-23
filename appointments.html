@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Bookings & Orders — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="appointments">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section tint-bg" style="padding:44px 0 40px">
+      <div class="wrap">
+        <span class="eyebrow">Your Health Dashboard</span>
+        <h1 style="font-size:clamp(28px,3.8vw,44px);margin:14px 0 10px">My Bookings & Orders</h1>
+        <p class="sub">All your consultations, medicine deliveries and lab checkups in one place. Saved on this device for this demo.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="wrap">
+        <div class="tabs">
+          <button class="tab active" data-tab="consult">🎥 Consultations <span id="cCount">0</span></button>
+          <button class="tab" data-tab="orders">🚚 Medicine Orders <span id="oCount">0</span></button>
+          <button class="tab" data-tab="lab">🩺 Checkups <span id="lCount">0</span></button>
+        </div>
+        <div class="tab-panel" data-panel="consult"><div class="card" id="consultList"></div></div>
+        <div class="tab-panel" data-panel="orders" style="display:none"><div class="card" id="orderList"></div></div>
+        <div class="tab-panel" data-panel="lab" style="display:none"><div class="card" id="labList"></div></div>
+
+        <div class="grid g3" style="margin-top:26px">
+          <a class="card card-pad service-card" style="display:block" href="doctors.html"><div class="service-icon">👨‍⚕️</div><h3>Book a Doctor</h3><p>Video or chat with AIIMS specialists.</p></a>
+          <a class="card card-pad service-card" style="display:block" href="pharmacy.html"><div class="service-icon">💊</div><h3>Order Medicines</h3><p>Doorstep delivery of genuine medicines.</p></a>
+          <a class="card card-pad service-card" style="display:block" href="diagnostics.html"><div class="service-icon">🧪</div><h3>Book a Checkup</h3><p>Home sample collection & lab tests.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

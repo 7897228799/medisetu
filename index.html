@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediSetu — AIIMS Doctors on Video & Chat, Medicine Delivery & Checkups</title>
+  <meta name="description" content="Consult verified AIIMS doctors on video call or chat, get prescriptions delivered from our online medical store, and book full-body checkups with diagnostic and trauma partners." />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">🏥 India’s Connected Care Platform</span>
+          <h1>Good doctors.<br /><em>Right at your home.</em></h1>
+          <p class="sub">Consult verified AIIMS & top-institute specialists over <strong>video call or chat</strong>. Get your prescription, medicines delivered to your door, and full-body checkups from trusted diagnostic partners.</p>
+          <div class="hero-cta">
+            <a href="#find" class="btn btn-primary">Find a Doctor →</a>
+            <a href="consultation.html?mode=chat" class="btn btn-outline">💬 Chat Now</a>
+            <a href="diagnostics.html" class="btn btn-ghost">🩺 Book Checkup</a>
+          </div>
+          <div class="trust-row">
+            <div class="trust-item"><div class="trust-icon">🎓</div><div><strong>AIIMS & Top Institutes</strong><span>Verified specialist profiles</span></div></div>
+            <div class="trust-item"><div class="trust-icon">🔒</div><div><strong>Private & Secure</strong><span>Encrypted video & chat</span></div></div>
+            <div class="trust-item"><div class="trust-icon">🚚</div><div><strong>Fast Delivery</strong><span>Genuine medicines at home</span></div></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="video-preview">
+            <span class="live-tag"><i></i> LIVE VIDEO CONSULT</span>
+            <div class="doc-avatar">AS</div>
+            <div class="doc-name">Dr. Ananya Sharma</div>
+            <div class="doc-spec">Cardiology · AIIMS New Delhi</div>
+            <div class="video-controls"><span>🎙️</span><span>📷</span><span>💬</span><span class="end">📞</span></div>
+          </div>
+          <div class="mini-chat">
+            <div class="bubble"><b>Dr. Ananya:</b> Your ECG looks stable. I’ve sent the prescription — you can order the medicines right here.</div>
+            <div class="time">✔ Prescription ready · Medicine delivery available</div>
+          </div>
+          <div class="hero-float"><div class="ic">✔️</div><div><strong>Digital Prescription</strong><small>Sent to your phone instantly</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search bar -->
+    <div class="wrap">
+      <form class="search-bar" id="heroSearch">
+        <label class="search-field"><span>🔍</span><input id="hQuery" placeholder="Search doctor, symptom or specialty..." aria-label="Search doctors" /></label>
+        <label class="search-field"><span>🩺</span><select id="hSpec" aria-label="Specialty">
+          <option value="">All Specialties</option>
+          <option>Cardiology</option><option>General Medicine</option><option>Pediatrics</option>
+          <option>Orthopedics</option><option>Dermatology</option><option>Gynecology</option>
+          <option>Neurology</option><option>Emergency & Trauma</option>
+        </select></label>
+        <label class="search-field"><span>📹</span><select id="hMode" aria-label="Consultation mode">
+          <option value="">Video or Chat</option><option value="video">Video Call</option><option value="chat">Chat Only</option>
+        </select></label>
+        <button class="btn btn-primary" type="submit">Search Doctors</button>
+      </form>
+    </div>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="eyebrow">Everything in One Place</span>
+          <h2>From consultation to recovery</h2>
+          <p class="sub">One platform connects doctors, prescribed medicines, diagnostic labs and trauma centres — so you never have to run around.</p>
+        </div>
+        <div class="grid g3" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured doctors -->
+    <section class="section tint-bg" id="find">
+      <div class="wrap">
+        <div class="section-head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div><span class="eyebrow">Verified Specialists</span><h2 style="margin-top:12px">Doctors from AIIMS & leading institutes</h2><p class="sub">View full profiles, qualifications and timings. Book a video call or start a chat in seconds.</p></div>
+          <a href="doctors.html" class="btn btn-outline">View All Doctors →</a>
+        </div>
+        <div class="grid g3" id="featuredDoctors"></div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center"><span class="eyebrow">How It Works</span><h2>4 simple steps to better health</h2></div>
+        <div class="grid g4 steps-grid">
+          <div class="card step-card"><div class="step-num">1</div><h3>Pick your doctor</h3><p>Browse verified AIIMS specialists by specialty, experience and availability.</p></div>
+          <div class="card step-card"><div class="step-num">2</div><h3>Video or chat consult</h3><p>Talk face-to-face or share symptoms & reports over secure chat.</p></div>
+          <div class="card step-card"><div class="step-num">3</div><h3>Get prescription & medicines</h3><p>Doctor sends a digital prescription. Order from our medical store for home delivery.</p></div>
+          <div class="card step-card"><div class="step-num">4</div><h3>Tests & follow-up</h3><p>Book checkups with diagnostic partners and follow up with the same doctor.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="section tint-bg" id="partners">
+      <div class="wrap">
+        <div class="section-head center"><span class="eyebrow">Our Partner Network</span><h2>Diagnostics & Trauma Tie-ups</h2><p class="sub">Home sample collection, digital reports and 24×7 emergency referrals through trusted national partners.</p></div>
+        <div class="grid g4" id="partnerGrid"></div>
+        <div style="text-align:center;margin-top:26px"><a href="diagnostics.html#partners" class="btn btn-primary">Explore All Checkups & Partners →</a></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center"><span class="eyebrow">Patient Stories</span><h2>Care that reaches you</h2></div>
+        <div class="grid g3" id="homeTestimonials"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-sm" id="faq">
+      <div class="wrap" style="max-width:820px">
+        <div class="section-head center"><span class="eyebrow">Help & FAQ</span><h2>Common questions</h2></div>
+        <details class="faq-item" open><summary>How do video and chat consultations work?</summary><div class="ans">Choose a doctor, select a time slot, and book. At your slot, open the Consultation Room for an encrypted video call, or send messages and photos over chat. Your doctor shares a digital prescription after the consult.</div></details>
+        <details class="faq-item"><summary>How are medicines delivered?</summary><div class="ans">Add the prescribed medicines from our online Medical Store (or upload your prescription). Our pharmacists verify the Rx and dispatch genuine medicines, usually within 2–4 hours in metro cities and 1–2 days elsewhere.</div></details>
+        <details class="faq-item"><summary>Which checkups can I book?</summary><div class="ans">Full-body health packages, CBC, thyroid, diabetes, lipid profile, Vitamin D/B12, ECG, X-Ray and ultrasound. Our diagnostic partners offer home sample collection and digital reports.</div></details>
+        <details class="faq-item"><summary>What about emergencies or trauma?</summary><div class="ans">Online consultation is not for emergencies. Call 112 / 108 immediately or go to the nearest trauma centre. Our emergency physicians can guide you online and connect you with partnered trauma networks for urgent referrals.</div></details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-sm">
+      <div class="wrap">
+        <div class="cta-band">
+          <div><h2>Your health, connected.</h2><p>Talk to an AIIMS doctor today, get your medicines delivered, and book your checkup — all from one place.</p></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a href="doctors.html" class="btn btn-primary" style="background:#fff;color:var(--blue-dark)">Book a Consultation</a><a href="pharmacy.html" class="btn btn-outline" style="border-color:rgba(255,255,255,.5);color:#fff">Medical Store</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

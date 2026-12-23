@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Profile — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="profile">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="profile-hero" id="profileHero"></section>
+
+    <section class="section-sm">
+      <div class="wrap profile-layout">
+        <div class="card card-pad" id="profileAbout"></div>
+
+        <div>
+          <div class="card card-pad" style="margin-bottom:18px">
+            <h3>Book a Consultation</h3>
+            <p style="font-size:12.5px;color:var(--muted);margin-top:4px">Choose video call or chat and a convenient slot.</p>
+            <div class="mode-pick" id="profileModes"></div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin:12px 0 4px"><span>Consultation fee</span><strong id="profileFee" style="font-size:18px;color:var(--blue)">₹699</strong></div>
+            <label style="font-size:12px;font-weight:700;color:var(--ink-2);display:block;margin-top:12px">Available Time Slots</label>
+            <div class="slot-grid" id="profileSlots"></div>
+            <div class="field" style="margin-bottom:12px"><label>Your Name *</label><input id="profileName" placeholder="Patient name" /></div>
+            <div class="field" style="margin-bottom:14px"><label>Symptoms / reason for visit</label><textarea id="profileSym" placeholder="Briefly describe your symptoms or upload reports during the consult"></textarea></div>
+            <button class="btn btn-primary btn-block" id="profileBookBtn">Confirm Booking →</button>
+            <div style="display:flex;gap:8px;margin-top:10px">
+              <button class="btn btn-outline btn-sm" style="flex:1" id="profileVideoNow">🎥 Instant Video</button>
+              <button class="btn btn-teal btn-sm" style="flex:1" id="profileChatNow">💬 Instant Chat</button>
+            </div>
+          </div>
+
+          <div class="card card-pad" id="profileExtras">
+            <h3>After Your Consult</h3>
+            <div class="info-list">
+              <div class="info-row"><span class="ic">📋</span><div><strong>Digital Prescription</strong><span>Sent instantly after your consultation</span></div></div>
+              <div class="info-row"><span class="ic">🚚</span><div><strong>Medicine Delivery</strong><span>Add prescribed medicines to cart for doorstep delivery</span></div></div>
+              <div class="info-row"><span class="ic">🩺</span><div><strong>Recommended Checkups</strong><span>Book lab tests with our diagnostic partners</span></div></div>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:16px"><a class="btn btn-outline btn-sm" style="flex:1" href="pharmacy.html">Medical Store</a><a class="btn btn-outline btn-sm" style="flex:1" href="diagnostics.html">Book Test</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

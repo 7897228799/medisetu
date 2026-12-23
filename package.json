@@ -1,0 +1,12 @@
+{
+  "name": "medisetu-healthcare",
+  "version": "1.0.0",
+  "description": "MediSetu - Online doctor consultations, medicine delivery, diagnostics & trauma network",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "license": "ISC",
+  "type": "commonjs"
+}

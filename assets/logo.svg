@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MediSetu logo">
+  <defs>
+    <linearGradient id="nokiaBlue" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1673D6"/>
+      <stop offset="0.55" stop-color="#0053A6"/>
+      <stop offset="1" stop-color="#00367A"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Nokia-style blue rounded badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#nokiaBlue)"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#glass)"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Bold connected "N" geometry inspired by the Nokia mark -->
+  <g fill="#ffffff" fill-opacity="0.24">
+    <path d="M13 15.5a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v33a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-33Z"/>
+    <path d="M41 15.5a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v33a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-33Z"/>
+    <path d="M18.3 46.9 42.4 15.7a2.6 2.6 0 0 1 4.1 3.2L22.4 50.1a2.6 2.6 0 0 1-4.1-3.2Z"/>
+  </g>
+
+  <!-- Stethoscope arc wrapping the treatment symbol -->
+  <path d="M21 40.5v4.2c0 4.2 3.4 7.6 7.6 7.6h2.2c2.6 0 4.7 2.1 4.7 4.7"
+        fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="35.5" cy="56.5" r="2.6" fill="#ffffff"/>
+
+  <!-- White medical disc + blue treatment cross -->
+  <circle cx="32" cy="30" r="13.5" fill="#ffffff"/>
+  <circle cx="32" cy="30" r="13.5" fill="none" stroke="#B8DCFF" stroke-width="1"/>
+  <path d="M29 22.5a1.6 1.6 0 0 1 1.6-1.6h2.8a1.6 1.6 0 0 1 1.6 1.6v5.9h5.9a1.6 1.6 0 0 1 1.6 1.6v2.8a1.6 1.6 0 0 1-1.6 1.6h-5.9v5.9a1.6 1.6 0 0 1-1.6 1.6h-2.8a1.6 1.6 0 0 1-1.6-1.6v-5.9h-5.9a1.6 1.6 0 0 1-1.6-1.6v-2.8a1.6 1.6 0 0 1 1.6-1.6h5.9v-5.9Z"
+        fill="#0053A6"/>
+</svg>

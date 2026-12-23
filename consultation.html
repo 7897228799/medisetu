@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video & Chat Consultation Room — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="consultation">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section tint-bg" style="padding:36px 0 44px">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
+          <div><span class="eyebrow">🔒 Private Consultation Room</span><h1 id="roomTitle" style="font-size:clamp(26px,3.2vw,38px);margin:12px 0 6px">Consultation Room</h1><p class="sub" style="font-size:14px">Demo prototype — video & chat are simulated locally; camera preview is optional.</p></div>
+          <div class="badges" style="margin:0"><span class="badge green">End-to-end private</span><span class="badge">Fee: <span id="roomFee">₹699</span></span></div>
+        </div>
+
+        <div class="filter-bar" style="grid-template-columns:1.5fr 1fr;align-items:center;margin-top:22px;margin-bottom:18px">
+          <div style="display:flex;align-items:center;gap:12px" id="consultDoc"></div>
+          <div class="mode-pick" id="roomModes" style="margin:0"></div>
+        </div>
+
+        <div class="consult-layout">
+          <!-- Video / call stage -->
+          <div>
+            <div class="stage" id="stage">
+              <span class="call-timer" id="timer" style="display:none">00:00</span>
+              <div class="doc-avatar" id="stageAvatar">AS</div>
+              <div class="stage-name" id="stageName">Dr. Ananya Sharma</div>
+              <div class="stage-sub" id="stageLabel">Video call ready</div>
+              <div class="self-view" id="videoOnly" style="display:none">
+                <video id="selfVideo" autoplay muted playsinline style="display:none"></video>
+                <span id="selfPlaceholder">🙂</span>
+              </div>
+              <div class="call-controls" id="callControls">
+                <button data-act="mic" title="Mute microphone">🎙️</button>
+                <button data-act="cam" title="Toggle camera">📷</button>
+                <button class="hangup" data-act="end" title="End call">📞</button>
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+              <button class="btn btn-primary" id="startCall">▶ Start Consultation</button>
+              <button class="btn btn-outline" id="copyRoomLink">🔗 Copy Consult Link</button>
+              <a class="btn btn-ghost" href="doctors.html">Change Doctor</a>
+            </div>
+          </div>
+
+          <!-- Chat -->
+          <div class="chat-box">
+            <div class="chat-head"><div class="doc-avatar">💬</div><div><strong>Secure Chat</strong><small>● Doctor usually replies within 2 min</small></div></div>
+            <div class="chat-msgs" id="chatMsgs"></div>
+            <div class="chat-input"><input id="chatInput" placeholder="Type a message or share symptoms..." /><button class="btn btn-primary btn-sm" id="sendChat">Send</button></div>
+          </div>
+        </div>
+
+        <!-- Prescription card -->
+        <div class="card card-pad prescription-box" id="prescriptionCard" style="display:none">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
+            <div><span class="eyebrow">📋 Digital Prescription</span><h3 style="margin-top:8px">Medicines suggested by your doctor</h3></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-outline btn-sm" id="downloadRx">⬇ Download Sample Rx</button><button class="btn btn-primary btn-sm" id="addRxCart">🛒 Add Medicines to Cart</button></div>
+          </div>
+          <div class="info-list" id="rxList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

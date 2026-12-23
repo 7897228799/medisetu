@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkups, Diagnostics & Trauma Partners — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="diagnostics">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section tint-bg" style="padding:44px 0 40px">
+      <div class="wrap">
+        <span class="eyebrow">🩺 All Types of Checkups</span>
+        <h1 style="font-size:clamp(28px,3.8vw,44px);margin:14px 0 10px">Tests at home or at our partner labs</h1>
+        <p class="sub">Full-body packages, blood tests, ECG, X-Ray and ultrasound through tie-ups with accredited diagnostic chains — plus 24×7 trauma centre partners for emergencies.</p>
+        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><a href="#tests" class="btn btn-primary">Browse Checkups</a><a href="#partners" class="btn btn-outline">View Partners</a></div>
+      </div>
+    </section>
+
+    <!-- Tests -->
+    <section class="section-sm" id="tests">
+      <div class="wrap">
+        <div class="filter-bar" style="grid-template-columns:1.5fr 1fr">
+          <div class="field"><label>Search test or package</label><input id="tQuery" placeholder="e.g. Full body, Thyroid, Vitamin D, ECG..." /></div>
+          <div class="field"><label>Category</label><select id="tCat">
+            <option value="">All Categories</option>
+            <option>Health Packages</option><option>Blood Tests</option><option>Vitamins</option><option>Imaging</option>
+          </select></div>
+        </div>
+        <div class="grid g3" id="testGrid"></div>
+      </div>
+    </section>
+
+    <!-- Partner network -->
+    <section class="section tint-bg" id="partners">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="eyebrow">Tie-ups & Emergency Network</span>
+          <h2>Diagnostic & Trauma Partners</h2>
+          <p class="sub">We connect your checkups and urgent care to established diagnostic chains and 24×7 trauma centres.</p>
+        </div>
+        <div class="grid g4" id="partnerGrid"></div>
+        <div class="card card-pad" style="margin-top:24px;border-color:#F6D8A8;background:var(--amber-soft);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+          <div><strong style="color:#8A4E00;font-size:16px">🚨 Emergency or accident?</strong><div style="font-size:13.5px;color:#8A4E00;margin-top:3px">Don’t wait for an online consult. Call ambulance or visit the nearest trauma centre right away.</div></div>
+          <div style="display:flex;gap:8px"><a href="tel:108" class="btn btn-primary btn-sm">📞 Call 108</a><a href="tel:112" class="btn btn-outline btn-sm">📞 Call 112</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

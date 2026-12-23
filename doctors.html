@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Verified Doctors — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="doctors">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section tint-bg" style="padding:44px 0 40px">
+      <div class="wrap">
+        <span class="eyebrow">Doctor Directory</span>
+        <h1 style="font-size:clamp(28px,3.8vw,44px);margin:14px 0 10px">Find your specialist</h1>
+        <p class="sub">Verified doctors from AIIMS, PGIMER, CMC and other leading institutes. Open any profile for full details, or book a video / chat consult directly.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="wrap">
+        <div class="filter-bar">
+          <div class="field"><label>Search</label><input id="dQuery" placeholder="Doctor name, specialty, symptom..." /></div>
+          <div class="field"><label>Specialty</label><select id="dSpec">
+            <option value="">All Specialties</option>
+            <option>Cardiology</option><option>General Medicine</option><option>Pediatrics</option>
+            <option>Orthopedics</option><option>Dermatology</option><option>Gynecology</option>
+            <option>Neurology</option><option>Emergency & Trauma</option>
+          </select></div>
+          <div class="field"><label>Institute</label><select id="dInst">
+            <option value="">All Institutes</option>
+            <option>AIIMS New Delhi</option><option>AIIMS Bhopal</option><option>AIIMS Jodhpur</option>
+            <option>AIIMS Rishikesh</option><option>AIIMS Patna</option><option>PGIMER Chandigarh</option><option>CMC Vellore</option>
+          </select></div>
+          <div class="field"><label>Consult Mode</label><select id="dMode">
+            <option value="">Video & Chat</option><option value="video">Video Call</option><option value="chat">Chat</option>
+          </select></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div class="count-line" id="docCount"></div>
+          <button class="btn btn-ghost btn-sm" id="clearFilters">Reset Filters</button>
+        </div>
+        <div class="grid g3" id="doctorsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

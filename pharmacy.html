@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Medical Store & Medicine Delivery — MediSetu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="pharmacy">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="section tint-bg" style="padding:44px 0 40px">
+      <div class="wrap">
+        <span class="eyebrow">🚚 Online Medical Store</span>
+        <h1 style="font-size:clamp(28px,3.8vw,44px);margin:14px 0 10px">Prescribed medicines, delivered home</h1>
+        <p class="sub">Add what your doctor prescribed, or upload a prescription and our pharmacists will verify and dispatch genuine medicines quickly.</p>
+        <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap"><a href="#rx" class="btn btn-primary">📋 Upload Prescription</a><a href="doctors.html" class="btn btn-outline">Need a Doctor?</a></div>
+      </div>
+    </section>
+
+    <!-- Upload prescription -->
+    <section class="section-sm" id="rx">
+      <div class="wrap">
+        <div class="card card-pad" style="display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;background:linear-gradient(120deg,#fff,#F1F8FF)">
+          <div>
+            <span class="eyebrow">Already have a prescription?</span>
+            <h2 style="font-size:24px;margin:12px 0 8px">Upload Rx & we’ll deliver</h2>
+            <p style="font-size:14px;color:var(--ink-2)">Take a clear photo of your doctor’s prescription (or a PDF). Our licensed pharmacist verifies the medicines, confirms the price and arranges doorstep delivery.</p>
+          </div>
+          <div style="padding:18px;border:1.5px dashed #A8CCF5;border-radius:14px;background:#fff">
+            <input type="file" id="rxUploadFile" accept="image/*,.pdf" style="width:100%;font-size:13px" />
+            <button class="btn btn-teal btn-block" id="rxUploadBtn" style="margin-top:12px">Submit Prescription</button>
+            <div id="rxUploadStatus" style="font-size:12.5px;color:var(--muted);margin-top:10px"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalogue -->
+    <section class="section-sm">
+      <div class="wrap">
+        <div class="filter-bar" style="grid-template-columns:1.5fr 1fr">
+          <div class="field"><label>Search medicines</label><input id="mQuery" placeholder="Medicine name, brand or category..." /></div>
+          <div class="field"><label>Category</label><select id="mCat">
+            <option value="">All Categories</option>
+            <option>Fever & Pain</option><option>Antibiotics</option><option>Stomach Care</option>
+            <option>Diabetes</option><option>Heart & BP</option><option>Allergy</option><option>Vitamins</option>
+          </select></div>
+        </div>
+        <div class="count-line" id="medCount"></div>
+        <div class="grid g4" id="medGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
